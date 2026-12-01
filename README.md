@@ -17,6 +17,8 @@ The uploaded PBIX contains two report pages:
 - **Product Analysis** – product distribution, order-status distribution, city-tier revenue, brand performance, size-wise inventory and a product revenue table.
 
 ![Myntra logo](assets/myntra-logo.png)
+<img width="928" height="612" alt="image" src="https://github.com/user-attachments/assets/5c01a565-5929-4d87-8f58-ef0f1e8ca318" />
+
 
 ## 2. Problem Statement
 
@@ -70,7 +72,7 @@ myntra-sales-product-analytics/
 │   └── diagram-icon.png
 │
 └── dataset/
-    └── (Add source dataset files here if you are permitted to share them)
+    
 ```
 
 The `assets/` images above are extracted from the uploaded PBIX or generated as report-layout references from its page and visual definitions. The layout references are explanatory illustrations, **not screenshots of live Power BI chart output**.
@@ -214,7 +216,7 @@ Tool: **Microsoft Power BI**
 
 ## 13. Acknowledgements
 
-- Thanks to the creators and providers of the source dataset used in this project. Add the verified dataset name and source link here.
+- Thanks to the creators and providers of the source dataset used in this project. 
 - Microsoft Power BI documentation and learning resources for supporting the report development process.
 - Myntra branding assets included in the PBIX are retained here for project documentation; their use does not imply endorsement or affiliation with Myntra.
 
@@ -228,11 +230,4 @@ Tool: **Microsoft Power BI**
 4. Navigate between **Sales Overview** and **Product Analysis**.
 5. Use the slicers to explore the report.
 
-## Future Enhancements
 
-- Add verified dataset provenance, row counts and date coverage.
-- Document the model relationships and DAX measures.
-- Add year/month/date filtering if a validated date field is available.
-- Add drill-through pages and richer tooltip pages.
-- Include quantified business insights with screenshots exported directly from Power BI.
-- Add a data refresh and publishing guide.
