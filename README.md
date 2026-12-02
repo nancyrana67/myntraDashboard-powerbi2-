@@ -5,6 +5,7 @@ An interactive **Power BI business intelligence project** built to explore Myntr
 > **Project file:** `myntraDashboard.pbix`  
 > **Tool:** Microsoft Power BI Desktop  
 > **Report canvas:** 1920 × 1080 (Fit to Page)
+> VIDEO LINK - https://drive.google.com/file/d/1MwOq45QKklJ9U3C-EXkmps41TOJx3y4P/view?usp=drive_link
 
 ---
 
